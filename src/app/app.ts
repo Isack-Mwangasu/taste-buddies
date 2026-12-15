@@ -8,5 +8,11 @@ import { RouterOutlet } from '@angular/router';
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('taste-buddies');
+  event ={
+  title: 'Taste Buddies Episode',
+  venue: 'Kilimani',
+  date : '24 January 2027',
+  price : '1500',
+  slotsleft : '12'
+  };
 }
