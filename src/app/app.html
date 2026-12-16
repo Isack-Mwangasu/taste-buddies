@@ -1,4 +1,4 @@
-<h1>{{ event.title }}</h1>
-<p>{{ event.venue }} . {{ event.date }}</p>
-<p>Ksh {{event.price}}</p>
-<p>{{event.slotsleft}} slotsleft</p>
+@for (e of events; track e.title) {
+    <app-event-card [event]="e"/>
+}
+<!-- The template  -->
